@@ -181,3 +181,21 @@ button{font-family:inherit}
 }
 
 .frame::before{content:"";position:absolute;left:-40px;right:-40px;top:-90px;bottom:-90px;background:url(../assets/frame-glow.png) center/100% 100% no-repeat;z-index:-1;pointer-events:none}
+
+.btn-img{position:relative;display:inline-block;width:200px;aspect-ratio:1035/273;margin:0;-webkit-tap-highlight-color:transparent}
+.btn-img img{position:absolute;left:-6.76%;top:-67.4%;width:113.4%;height:auto;max-width:none;transition:opacity .4s ease}
+.btn-img .h{opacity:0}
+.btn-img:hover .h,.btn-img:focus-visible .h{opacity:1}
+.btn-img:hover .n,.btn-img:focus-visible .n{opacity:0}
+.btn-img:focus-visible{outline:2px solid #5cffc9;outline-offset:6px}
+
+.btn-row{align-items:center}
+
+.btn-img::after{content:"";position:absolute;inset:0;clip-path:polygon(0 50%,9.6% 0,90.4% 0,100% 50%,90.4% 100%,9.6% 100%);background:linear-gradient(100deg,rgba(5,14,17,0) 15%,rgba(92,255,201,.55) 42%,rgba(255,255,255,.85) 50%,rgba(92,255,201,.55) 58%,rgba(5,14,17,0) 85%) 120% 0/300% 100% no-repeat;opacity:0;pointer-events:none}
+.btn-img:hover::after,.btn-img:focus-visible::after{animation:wpShimmer 1.25s ease-in-out 1 both}
+.btn-goodreads{position:relative;isolation:isolate;transition:color .6s ease,box-shadow .7s ease}
+.btn-goodreads::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(5,14,17,.3),rgba(5,14,17,.3)),url(../assets/button-fill.jpg) center 40%/cover;opacity:0;transition:opacity .8s ease-in-out}
+.btn-goodreads:hover,.btn-goodreads:focus-visible{background-color:transparent;color:var(--mint);box-shadow:inset 0 0 0 1px var(--mint),inset 0 0 5px 2px rgba(92,255,201,.3),0 0 12px rgba(92,255,201,.4)}
+.btn-goodreads:hover::before,.btn-goodreads:focus-visible::before{opacity:1}
+.btn-goodreads .lbl{position:relative}
+@media (prefers-reduced-motion:reduce){.btn-img:hover::after{animation:none}}
